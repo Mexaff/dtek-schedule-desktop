@@ -1,0 +1,10 @@
+# налаштування з адресою користувача
+settings.json*
+# збирання
+.buildenv/
+build/
+dtek_schedule_v2/res/*
+!dtek_schedule_v2/res/README.txt
+browser/
+__pycache__/
+.venv/
